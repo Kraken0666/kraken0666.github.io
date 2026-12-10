@@ -1059,16 +1059,21 @@ h2 {
 
 #index #nav_index, #torrents #nav_torrents, #requests #nav_requests, #forums #nav_forums, #top10 #nav_top10, #rules #nav_rules, #staff #nav_staff, #chat #nav_irc, #wiki #nav_wiki, #collage #nav_collages {
 	background-color: var(--panel-2);
-	box-shadow: inset 0 -2px 0 var(--accent);
 }
 
 #menu ul li a {
 	color: var(--text);
+	box-shadow: inset 0 -2px 0 transparent;
 }
 
 #menu ul li a:hover {
 	background-color: var(--panel-2);
 	color: var(--link-hover);
+	box-shadow: inset 0 -2px 0 #ffffff;
+}
+
+#index #nav_index a, #torrents #nav_torrents a, #requests #nav_requests a, #forums #nav_forums a, #top10 #nav_top10 a, #rules #nav_rules a, #staff #nav_staff a, #chat #nav_irc a, #wiki #nav_wiki a, #collage #nav_collages a {
+	box-shadow: inset 0 -2px 0 var(--accent);
 }
 
 #userinfo {
